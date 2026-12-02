@@ -62,4 +62,15 @@ DESCRIPTION:platí 30.11.–1.12.\, běžně 24\,90 Kč\, verdikt ojeb.cz:
 URL:https://ojeb.cz/akce/billa-2026-11-25/kunin-trvanlive-mleko-1-5-1l
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:penny-2026-12-02/hello-ovocna-svacinka-190g@akce-hlidac
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261209
+SUMMARY:🍎 Penny: Hello Ovocná svačinka 190 g – 11\,90 Kč
+DESCRIPTION:platí 2.12.–8.12.\, běžně 14\,90 Kč\, verdikt ojeb.cz: o
+ jeb\nhttps://ojeb.cz/akce/penny-2026-12-02/hello-ovocna-svacinka-190g
+URL:https://ojeb.cz/akce/penny-2026-12-02/hello-ovocna-svacinka-190g
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
