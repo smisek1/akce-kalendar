@@ -73,4 +73,40 @@ DESCRIPTION:platí 2.12.–8.12.\, běžně 14\,90 Kč\, verdikt ojeb.cz: o
 URL:https://ojeb.cz/akce/penny-2026-12-02/hello-ovocna-svacinka-190g
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:billa-2026-12-09/hello-ovocna-presnidavka-100g@akce-hlidac
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261216
+SUMMARY:🍎 Billa: Hello Ovocná přesnídávka 100 g – 8\,90 Kč
+DESCRIPTION:platí 9.12.–15.12.\, verdikt ojeb.cz: nicmoc\nhttps://ojeb.c
+ z/akce/billa-2026-12-09/hello-ovocna-presnidavka-100g
+URL:https://ojeb.cz/akce/billa-2026-12-09/hello-ovocna-presnidavka-100g
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:penny-2026-12-09/hello-ovocna-svacinka-190g@akce-hlidac
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261216
+SUMMARY:🍎 Penny: Hello Ovocná svačinka 190 g – 11\,90 Kč
+DESCRIPTION:platí 9.12.–15.12.\, běžně 14\,90 Kč\, verdikt ojeb.cz: 
+ ojeb\nhttps://ojeb.cz/akce/penny-2026-12-09/hello-ovocna-svacinka-190g
+URL:https://ojeb.cz/akce/penny-2026-12-09/hello-ovocna-svacinka-190g
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:billa-2026-12-09/madeta-jihoceske-trvanlive-mleko-1-5-1l@akce-hlidac
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+SUMMARY:🥛 Billa: Madeta Jihočeské trvanlivé mléko 1\,5% 1 l – 9\,9
+ 0 Kč
+DESCRIPTION:platí 14.12.–15.12.\, běžně 24\,90 Kč\, verdikt ojeb.cz:
+  nicmoc\nhttps://ojeb.cz/akce/billa-2026-12-09/madeta-jihoceske-trvanlive-
+ mleko-1-5-1l
+URL:https://ojeb.cz/akce/billa-2026-12-09/madeta-jihoceske-trvanlive-mleko-
+ 1-5-1l
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
