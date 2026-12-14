@@ -109,4 +109,15 @@ URL:https://ojeb.cz/akce/billa-2026-12-09/madeta-jihoceske-trvanlive-mleko-
  1-5-1l
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:lidl-2026-12-14/hello-svacinka-100g@akce-hlidac
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:🍎 Lidl: Hello Svačinka 100 g – 8\,90 Kč
+DESCRIPTION:platí 14.12.–16.12.\, běžně 12\,90 Kč\, verdikt ojeb.cz:
+  ojeb\nhttps://ojeb.cz/akce/lidl-2026-12-14/hello-svacinka-100g
+URL:https://ojeb.cz/akce/lidl-2026-12-14/hello-svacinka-100g
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
